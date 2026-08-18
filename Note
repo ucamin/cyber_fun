@@ -1,0 +1,8 @@
+Delete Temp File:
+
+del /q /f /s "%temp%\*“
+
+Check WiFI
+
+netsh wlan show profiles
+netsh wlan show profile name="Amin" key=clear
