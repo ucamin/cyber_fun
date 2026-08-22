@@ -6,3 +6,17 @@ Check WiFI
 
 netsh wlan show profiles
 netsh wlan show profile name="Amin" key=clear
+
+
+
+
+# A lightweight Docker file manager.
+
+sudo docker run -d \
+--name filebrowser \
+--restart unless-stopped \
+-p 8081:80 \
+-v /mnt/media:/srv/media \
+-v /mnt/backup:/srv/backup \
+-v /home/admin/filebrowser:/database \
+filebrowser/filebrowser
