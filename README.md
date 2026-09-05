@@ -95,6 +95,15 @@ http://SERVER-IP:8081
 - Backup Procedures
 * Security Checks
 
+
+
+
+
+## Free Domain
+
+
+https://www.infinityfree.com/
+
 ---
 
 _Last Updat*d: August 2026_
